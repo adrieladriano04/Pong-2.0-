@@ -7,6 +7,7 @@
     {"id":{"name":"objGol2","path":"objects/objGol2/objGol2.yy",},"order":5,},
     {"id":{"name":"sprSetaR","path":"sprites/sprSetaR/sprSetaR.yy",},"order":13,},
     {"id":{"name":"objModo","path":"objects/objModo/objModo.yy",},"order":8,},
+    {"id":{"name":"Script2","path":"scripts/Script2/Script2.yy",},"order":1,},
     {"id":{"name":"objPlacar","path":"objects/objPlacar/objPlacar.yy",},"order":6,},
     {"id":{"name":"scrGlobal","path":"scripts/scrGlobal/scrGlobal.yy",},"order":0,},
     {"id":{"name":"objSetaRL","path":"objects/objSetaRL/objSetaRL.yy",},"order":15,},
