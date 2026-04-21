@@ -31,18 +31,18 @@ if global.jogadores <= 2 exit
 vspeed = global.spd
 if global.dificuldade = 1
 {
-	velSub = -1
-	velSup = 1
-}
-if global.dificuldade = 2
-{
 	velSub = -2
 	velSup = 2
 }
-if global.dificuldade = 3
+if global.dificuldade = 2
 {
 	velSub = -3
 	velSup = 3
+}
+if global.dificuldade = 3
+{
+	velSub = -4
+	velSup = 4
 }
 if global.dificuldade = 4
 {
